@@ -1,1 +1,1 @@
-# JenkinsCourse
+# JenkinsCourse tutorial
